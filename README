@@ -1,0 +1,48 @@
+Proyecto de Adopciones y Usuarios
+Descripción
+Este proyecto es una API RESTful para gestionar usuarios y adopciones de mascotas. La API permite realizar operaciones CRUD (Crear, Leer, Actualizar, Eliminar) para ambos módulos.
+
+Tecnologías Utilizadas
+Node.js: Entorno de ejecución del lado del servidor.
+
+Express.js: Framework web para Node.js.
+
+MongoDB: Base de datos NoSQL.
+
+Docker: Para la contenerización de la aplicación.
+
+Swagger: Para la documentación de la API.
+
+Jest & Supertest: Para las pruebas funcionales.
+
+Docker
+Imagen de Docker Hub
+
+La imagen de este proyecto está disponible en Docker Hub y puede ser descargada y ejecutada directamente.
+
+Enlace de la imagen: https://www.google.com/search?q=https://hub.docker.com/r/santidocs/bcknd3
+
+Cómo Usar la Imagen
+
+Para ejecutar la aplicación en un contenedor, asegúrate de tener Docker instalado y luego usa el siguiente comando en tu terminal:
+
+docker run -p 8080:8080 -d santidocs/bcknd3
+
+docker run: Comando para ejecutar un nuevo contenedor.
+
+-p 8080:8080: Mapea el puerto 8080 de tu máquina local al puerto 8080 del contenedor.
+
+-d: Ejecuta el contenedor en segundo plano (modo detached).
+
+santidocs/bcknd3: Nombre de la imagen que se va a utilizar.
+
+Construir la Imagen (Opcional)
+
+Si deseas construir la imagen desde el código fuente, puedes usar el Dockerfile proporcionado en el proyecto. Asegúrate de estar en el directorio raíz del proyecto y ejecuta:
+
+docker build -t bcknd3 .
+
+Pruebas Funcionales
+Para ejecutar las pruebas funcionales del proyecto, utiliza el siguiente comando:
+
+npm test
